@@ -37,12 +37,19 @@ const allowedOrigins = [
   'http://localhost:5174',
   'http://localhost:3000',
   process.env.CLIENT_URL,
+  process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : null,
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : null,
 ].filter(Boolean);
 
 app.use(cors({
   origin: (origin, callback) => {
     // Allow non-browser requests or allowed origins
-    if (!origin || allowedOrigins.includes(origin) || (process.env.NODE_ENV !== 'production' && /^http:\/\/localhost:\d+$/.test(origin))) {
+    if (
+      !origin ||
+      allowedOrigins.includes(origin) ||
+      /\.vercel\.app$/.test(origin) ||
+      (process.env.NODE_ENV !== 'production' && /^http:\/\/localhost:\d+$/.test(origin))
+    ) {
       return callback(null, true);
     }
     return callback(new Error('Blocked by CORS policy'));
@@ -313,6 +320,15 @@ app.post('/api/contact', async (req, res) => {
   }
 });
 
+// Root service status endpoint
+app.get('/', (req, res) => {
+  res.json({
+    service: 'auxra-server',
+    status: 'healthy',
+    timestamp: new Date().toISOString(),
+  });
+});
+
 // Health check endpoint
 app.get('/api/health', (req, res) => {
   res.json({
@@ -333,8 +349,12 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Internal Server Error' });
 });
 
-app.listen(PORT, () => {
-  console.log(`[AUXRA API] Server active on port ${PORT} | Security headers & Rate limiting enabled`);
-});
+// Start listening only in standalone/local environments
+// In Vercel Services, Vercel executes the exported Express app as a serverless/fluid compute handler
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`[AUXRA API] Server active on port ${PORT} | Security headers & Rate limiting enabled`);
+  });
+}
 
 export default app;
