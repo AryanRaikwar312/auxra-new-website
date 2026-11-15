@@ -1,0 +1,124 @@
+/* Animation Keyframes for Neo-Brutalist Acid Design */
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  width: max-content;
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes float-subtle {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-float {
+  animation: float-subtle 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Ensure smooth non-scaling strokes on SVGs */
+.vector-stroke {
+  vector-effect: non-scaling-stroke;
+}
+
+.will-change-transform {
+  will-change: transform, opacity;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Continuous Organic Motion for Abstract Gradient Wave */
+@keyframes aura-wave-flow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1.05) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(-2%, 1.8%, 0) scale(1.09) rotate(0.9deg);
+  }
+  50% {
+    transform: translate3d(2.2%, -2%, 0) scale(1.04) rotate(-0.8deg);
+  }
+  75% {
+    transform: translate3d(-1.5%, -1.2%, 0) scale(1.08) rotate(0.5deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.05) rotate(0deg);
+  }
+}
+
+.animate-aura-wave {
+  animation: aura-wave-flow 15s ease-in-out infinite;
+  will-change: transform;
+  transform-origin: center center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-aura-wave {
+    animation: none !important;
+  }
+}
+
+/* Subtle, Premium Scroll Reveal Transitions */
+.reveal-init {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  will-change: transform, opacity;
+  transition: opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1), transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-card {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0) scale(0.985);
+  will-change: transform, opacity;
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-init.is-revealed,
+.reveal-card.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  will-change: auto;
+}
+
+/* Sequential Stagger Delays */
+.stagger-1 { transition-delay: 0.05s; }
+.stagger-2 { transition-delay: 0.10s; }
+.stagger-3 { transition-delay: 0.15s; }
+.stagger-4 { transition-delay: 0.20s; }
+.stagger-5 { transition-delay: 0.25s; }
+.stagger-6 { transition-delay: 0.30s; }
+.stagger-7 { transition-delay: 0.35s; }
+.stagger-8 { transition-delay: 0.40s; }
+.stagger-9 { transition-delay: 0.45s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init,
+  .reveal-card {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

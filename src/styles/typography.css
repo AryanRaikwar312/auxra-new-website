@@ -1,0 +1,71 @@
+/* Typography Styles for AUXRA System */
+
+/* DISPLAY & MAIN HEADINGS */
+/* Font Family: Commissioner, Font Weight: 900, Line Height: 0.96–1.06, Letter Spacing: Slightly tight */
+.font-display {
+  font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+  text-transform: uppercase;
+}
+
+.font-display-strong {
+  font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+/* SUBHEADINGS */
+/* Font Family: Commissioner, Font Weight: 700–900, Noticeably stronger than paragraph */
+.font-subheading {
+  font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+}
+
+/* BODY TEXT & PARAGRAPHS */
+/* Font Family: Commissioner, Font Weight: 500–600, Base Size: 21px, Line Height: 1.5 */
+.font-body {
+  font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+p {
+  font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+/* UTILITY TEXT & NAVIGATION */
+/* Font Family: Helvetica Neue, Font Weight: 400–500 */
+.font-nav {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+}
+
+/* TECHNICAL LABELS & MONOSPACE ACCENTS */
+/* Font Family: Lucida Console, Font Weight: 400 */
+.font-mono {
+  font-family: 'Lucida Console', Monaco, 'Courier New', Courier, monospace;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+/* Royal blue accent helpers */
+.text-royal {
+  color: #2627c0;
+}
+
+.bg-royal {
+  background-color: #2627c0;
+}
