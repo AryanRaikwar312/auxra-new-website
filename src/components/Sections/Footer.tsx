@@ -97,8 +97,8 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="mailto:hello@auxra.agency" className="hover:text-acid transition-colors inline-flex items-center gap-1.5">
-                  <span>hello@auxra.agency</span>
+                <a href="mailto:aryanraikwar312005@gmail.com" className="hover:text-acid transition-colors inline-flex items-center gap-1.5">
+                  <span>aryanraikwar312005@gmail.com</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               </li>

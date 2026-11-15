@@ -90,10 +90,10 @@ export const Contact: React.FC = () => {
                   DIRECT EMAIL INQUIRIES
                 </span>
                 <a
-                  href="mailto:hello@auxra.agency"
+                  href="mailto:aryanraikwar312005@gmail.com"
                   className="font-mono text-base sm:text-lg font-normal text-ink hover:underline flex items-center gap-2"
                 >
-                  <span>hello@auxra.agency</span>
+                  <span>aryanraikwar312005@gmail.com</span>
                   <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
                 </a>
               </div>
