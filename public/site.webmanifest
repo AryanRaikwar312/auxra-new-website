@@ -1,0 +1,24 @@
+{
+  "name": "auxra — Digital Growth & Intelligent Automation",
+  "short_name": "auxra",
+  "description": "Digital growth and AI automation agency specializing in custom web development, technical SEO, performance marketing, WhatsApp AI agents, RAG knowledge systems, and n8n automation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8F4E8",
+  "theme_color": "#09090B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+# auxra (https://www.auxra.space) — Complete Agency Knowledge Base
+
+## About auxra
+auxra (`www.auxra.space`) is a digital growth and AI automation agency focused on helping businesses adapt, connect, and grow in an increasingly digital world. auxra combines creative design, modern web engineering, search engine optimization (SEO), performance marketing, and practical AI-powered automation under one roof.
+
+Core Philosophy:
+- Design with intention.
+- Build with purpose.
+- Grow with intelligence.
+
+Official Channels:
+- Website: https://www.auxra.space/
+- Email: aryanraikwar312005@gmail.com
+- WhatsApp: +91 8085778257 (https://wa.me/918085778257)
+- Operations: Remote-First Global Digital Studio (Serving Businesses Worldwide)
+
+---
+
+## Detailed Services & Capabilities
+
+### 1. Website Design & Development
+We create professional, responsive, and thoughtfully designed websites that communicate your brand, showcase your services, and turn visitors into meaningful inquiries.
+Capabilities: Business Website Development, Landing Page Design, UI/UX Design, Responsive Web Development, E-commerce Website Development, WordPress Development, Custom Website Development, Website Redesign, Website Speed Optimization, Website Maintenance.
+
+### 2. Search Engine Optimization (SEO)
+We help businesses improve their search visibility through technical optimization, relevant content, keyword research, and local search strategies.
+Capabilities: Technical SEO, On-Page SEO, Off-Page SEO, Website SEO Audit, Keyword Research, Competitor Analysis, Local SEO, Google Business Profile Optimization, Google Search Console Setup, Google Analytics Integration, Sitemap and Indexing, Schema Markup, Content Optimization, SEO Reporting.
+
+### 3. Social Media Management
+We develop social media strategies and create engaging content that communicates your brand identity, connects with your audience, and maintains a consistent digital presence.
+Capabilities: Instagram Management, Facebook Management, LinkedIn Management, Social Media Strategy, Content Planning, Creative Design, Reels and Short-Form Videos, Caption Writing, Hashtag Research, Content Calendars, Scheduling and Publishing, Festival Campaigns, Performance Analytics.
+
+### 4. Performance Marketing
+We plan, launch, and manage digital advertising campaigns that help businesses reach relevant audiences, generate inquiries, and improve marketing performance.
+Capabilities: Meta Ads Management, Facebook Ads, Instagram Ads, Lead Generation Campaigns, Audience Research, Campaign Strategy, Creative Development, Retargeting Campaigns, Conversion Tracking, Pixel and Events Setup, Campaign Optimization, Performance Reporting.
+
+### 5. WhatsApp AI Agents
+We develop AI-powered WhatsApp assistants that help businesses respond to customer inquiries, share product and service information, capture leads, and automate everyday conversations.
+Capabilities: WhatsApp Business Cloud API Integration, AI-Powered WhatsApp Chatbots, Automated Customer Support, FAQ Automation, Product and Service Information, Lead Collection, Customer Qualification, Appointment Booking, Human Handover, Automated Notifications, Follow-Up Workflows.
+
+### 6. AI & RAG Systems
+We transform business information spread across documents, catalogs, websites, and internal resources into intelligent knowledge systems.
+Capabilities: RAG-Based AI Systems, Business-Specific AI Assistants, Document-Based Knowledge Bases, PDF Processing, Intelligent Information Retrieval, Vector Database Integration, Product Knowledge Systems, Service Information Assistants, AI-Powered Question Answering, Knowledge Base Management.
+
+### 7. Business Process Automation
+We connect business applications and build intelligent workflows that reduce repetitive tasks and improve operational efficiency.
+Capabilities: n8n Workflow Automation, Email Automation, Inquiry Notifications, WhatsApp Automation, Lead Routing, Appointment Booking, Automated Follow-Ups, Form-to-CRM Integration, Third-Party API Integration, Business Process Automation.
+
+### 8. Lead Management & CRM
+We create connected lead management systems that help businesses capture, organize, track, and manage customer inquiries throughout their journey.
+Capabilities: Lead Capture Systems, Lead Qualification, CRM Integration, Customer Inquiry Dashboards, Lead Tracking, Automated Notifications, Follow-Up Automation, Customer Database Management, Sales Pipeline Organization.
+
+### 9. Content Creation & Branding
+We create brand assets and promotional content that help businesses communicate their personality, showcase their offerings, and connect with their audience.
+Capabilities: Brand Identity Design, Logo and Visual Design, Creative Direction, Social Media Creatives, Promotional Videos, Reels and Short-Form Videos, UGC-Style Video Content, Festival Creatives, Campaign Designs, Content Strategy, Marketing Collateral, Visual Storytelling.
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+Q: What services does auxra provide?
+A: auxra provides website development, SEO, social media management, performance marketing, WhatsApp AI agents, RAG-based AI systems, business automation, lead management, and creative content services.
+
+Q: Can auxra build a complete business website?
+A: Yes. auxra creates business websites, landing pages, multi-page websites, and e-commerce experiences based on client requirements.
+
+Q: Can you integrate an AI chatbot with WhatsApp?
+A: Yes. auxra integrates WhatsApp Business Cloud API with an AI assistant to automate customer communication, answer business-related questions, and collect inquiries.
+
+Q: How does the WhatsApp AI assistant get business information?
+A: auxra connects the assistant to a business-specific knowledge base containing approved information such as services, products, FAQs, catalogs, and documents.
+
+Q: Do you provide Google SEO services?
+A: Yes. auxra's SEO services include technical SEO, on-page optimization, keyword research, local SEO, Google Business Profile optimization, and performance monitoring.
+
+Q: Do you manage Facebook and Instagram advertisements?
+A: Yes. auxra plans and manages Meta advertising campaigns, including audience research, campaign setup, creative coordination, optimization, and reporting. Advertising spend is separate.
+
+Q: Can you automate existing business processes?
+A: Yes. auxra evaluates existing processes and builds workflows using automation platforms, APIs, and business integrations.
+
+Q: Do you provide social media management?
+A: Yes. auxra helps businesses with content strategy, creative development, reels, scheduling, publishing, and performance reporting.
+
+Q: Can you work with an existing website?
+A: Yes. auxra can review an existing website and help with redesign, optimization, SEO, integrations, and additional functionality.
+
+Q: Are domain and hosting charges included?
+A: Domain registration and website hosting are separate expenses purchased and renewed according to the selected provider and plan.
+
+Q: Are WhatsApp API and AI usage charges included?
+A: WhatsApp API, AI model usage, and other third-party service charges depend on the provider and usage and are billed separately where applicable.
+
+Q: How can I start a project?
+A: You can contact auxra at https://www.auxra.space/#contact, email aryanraikwar312005@gmail.com, or message via WhatsApp at https://wa.me/918085778257.

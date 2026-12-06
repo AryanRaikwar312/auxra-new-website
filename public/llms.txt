@@ -1,0 +1,27 @@
+# auxra (auxra.space)
+
+> auxra is a digital growth and intelligent AI automation agency helping businesses build modern websites, rank on Google search, run performance marketing, and deploy 24/7 WhatsApp AI agents, RAG knowledge systems, and n8n workflow automations.
+
+Official Website: https://www.auxra.space
+Contact Email: aryanraikwar312005@gmail.com
+WhatsApp Direct: https://wa.me/918085778257 (+91 8085778257)
+Service Area: Worldwide (Remote-First Global Digital Studio)
+
+## Core Divisions & Services
+
+### 01. Digital Growth
+- [Website Design & Development](https://www.auxra.space/#services): Custom websites, landing pages, UI/UX design, e-commerce, WordPress, website redesign, and speed optimization.
+- [Search Engine Optimization (SEO)](https://www.auxra.space/#services): Technical SEO, On-Page SEO, Off-Page SEO, keyword research, local SEO, Google Business Profile optimization, Search Console & Analytics setup, XML sitemaps, and Schema markup.
+- [Social Media Management](https://www.auxra.space/#services): Instagram, Facebook, and LinkedIn strategy, reels, content calendars, and analytics.
+- [Performance Marketing](https://www.auxra.space/#services): Meta Ads (Facebook & Instagram), lead generation campaigns, pixel & conversion tracking, and retargeting.
+- [Content Creation & Branding](https://www.auxra.space/#services): Brand identity design, logo and visual systems, creative direction, and promotional/UGC videos.
+
+### 02. AI & Intelligent Automation
+- [WhatsApp AI Agents](https://www.auxra.space/#services): Official WhatsApp Business Cloud API chatbots for 24/7 customer support, lead capture, qualification, appointment booking, and human handover.
+- [AI & RAG Systems](https://www.auxra.space/#services): Custom Retrieval-Augmented Generation (RAG) assistants connected to business PDFs, catalogs, FAQs, and vector databases.
+- [Business Process Automation](https://www.auxra.space/#services): n8n workflow automation, email automation, lead routing, form-to-CRM syncing, and third-party API integrations.
+- [Lead Management & CRM](https://www.auxra.space/#services): Connected lead capture, customer inquiry dashboards, automated follow-ups, and sales pipeline organization.
+
+## Full Machine-Readable Knowledge Base
+- [Complete Service Catalog & FAQs](https://www.auxra.space/llms-full.txt): Detailed breakdown of all capabilities, workflows, industries served, and frequently asked questions.
+- [XML Sitemap](https://www.auxra.space/sitemap.xml)
