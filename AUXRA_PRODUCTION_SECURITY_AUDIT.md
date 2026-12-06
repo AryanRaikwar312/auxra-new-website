@@ -122,7 +122,7 @@ When importing this project into Vercel:
    - `SMTP_USER`: *Your Gmail address*
    - `SMTP_PASS`: *Your 16-character Google App Password*
    - `CONTACT_EMAIL`: `aryanraikwar312005@gmail.com` (Your designated notification inbox for inquiries)
-   - `SMTP_FROM`: `auxra <noreply@auxra.agency>`
+   - `SMTP_FROM`: `auxra <noreply@auxra.space>`
 3. **DO NOT** prefix these variables with `VITE_`. Keeping them without `VITE_` ensures they remain strictly server-side and invisible to visitors.
 
 ### Action 2: Verifying or Generating a Google App Password

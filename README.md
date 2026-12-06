@@ -90,7 +90,7 @@ The optimized assets will be generated in `dist/`.
    - `SMTP_USER`: `your-gmail@gmail.com`
    - `SMTP_PASS`: `your-16-character-google-app-password`
    - `CONTACT_EMAIL`: `aryanraikwar312005@gmail.com`
-   - `SMTP_FROM`: `auxra <noreply@auxra.agency>`
+   - `SMTP_FROM`: `auxra <noreply@auxra.space>`
 4. Deploy! Inquiries submitted through the contact form will automatically dispatch to your notification inbox.
 
 ---

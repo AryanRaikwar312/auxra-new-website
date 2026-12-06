@@ -36,6 +36,8 @@ const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:5174',
   'http://localhost:3000',
+  'https://www.auxra.space',
+  'https://auxra.space',
   process.env.CLIENT_URL,
   process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : null,
   process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : null,
@@ -193,7 +195,7 @@ ${escapeHTML(data.message)}
     </div>
 
     <div style="margin-top: 24px; padding-top: 20px; border-top: 2px solid #D9D5CA; font-size: 12px; color: #666;">
-      <p style="margin: 0;">Submitted securely from auxra.agency</p>
+      <p style="margin: 0;">Submitted securely from www.auxra.space</p>
       <p style="margin: 8px 0 0;">${new Date().toISOString()}</p>
     </div>
   </div>

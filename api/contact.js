@@ -141,7 +141,7 @@ ${escapeHTML(data.message)}
     </div>
 
     <div style="margin-top: 24px; padding-top: 20px; border-top: 2px solid #D9D5CA; font-size: 12px; color: #666;">
-      <p style="margin: 0;">Submitted securely from auxra.agency</p>
+      <p style="margin: 0;">Submitted securely from www.auxra.space</p>
       <p style="margin: 8px 0 0;">${new Date().toISOString()}</p>
     </div>
   </div>
